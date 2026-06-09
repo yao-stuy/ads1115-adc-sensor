@@ -1,0 +1,5 @@
+# Viam Python SDK
+viam-sdk>=0.28.0
+
+# I2C communication
+smbus2>=0.4.1

@@ -1,0 +1,17 @@
+{
+  "module_id": "your-namespace:ads1115-sensor",
+  "visibility": "private",
+  "url": "",
+  "description": "ADS1115 16-bit 4-channel ADC sensor module over I2C for Raspberry Pi.",
+  "models": [
+    {
+      "api": "rdk:component:sensor",
+      "model": "your-namespace:ads1115-sensor:ads1115",
+      "description": "ADS1115 ADC — reads 1–4 single-ended channels over I2C, reports raw signed counts and calculated voltages."
+    }
+  ],
+  "entrypoint": "run.sh",
+  "build": {
+    "build": "./build.sh"
+  }
+}
